@@ -1,21 +1,45 @@
 ## Home
-- ### [About the mod](https://github.com/arqante/BaseModEx/wiki/home)
+<h3>
+  <ul>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/home">About the mod</li>
+  </ul>
+</h3>
 
 ## Color Functions
-- ### [Adding new colors with `CustomColor`](https://github.com/arqante/BaseModEx/wiki/Color-Functions#adding-new-colors-with-customcolor)
-- ### [Replacing colors](https://github.com/arqante/BaseModEx/wiki/Color-Functions#replacing-colors)
-- ### [Other functions](https://github.com/arqante/BaseModEx/wiki/Color-Functions#other-functions)
+<h3>
+  <ul>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/Color-Functions#adding-new-colors-with-customcolor">Adding new colors with <code>CustomColor</code></a></li>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/Color-Functions#replacing-colors">Replacing colors</li>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/Color-Functions#other-functions">Other functions</li>
+  </ul>
+</h3>
 
 ## CustomColor
-- ### [About `CustomColor`](https://github.com/arqante/BaseModEx/wiki/CustomColor#about-customcolor)
-- ### [More `Builder` functions](https://github.com/arqante/BaseModEx/wiki/CustomColor#more-builder-functions)
+<h3>
+  <ul>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/CustomColor">About <code>CustomColor</code></a></li>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/CustomColor#more-builder-functions">More <code>Builder</code> functions</li>
+  </ul>
+</h3>
 
 ## Unlock Functions
-- ### [Unlock by `PlayerClass`](https://github.com/arqante/BaseModEx/wiki/Unlock-Functions#unlock-by-playerclass)
-- ### [Other functions](https://github.com/arqante/BaseModEx/wiki/Unlock-Functions#other-functions)
+<h3>
+  <ul>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/Unlock-Functions#unlock-by-playerclass">Unlock by <code>PlayerClass</code></a></li>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/Unlock-Functions#other-functions">Other functions</a></li>
+  </ul>
+</h3>
 
 ## More Functions
-- ### [Character functions](https://github.com/arqante/BaseModEx/wiki/Character-Functions)
+<h3>
+  <ul>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/Character-Functions">Character functions</li>
+  </ul>
+</h3>
 
 ## Patches
-- ### [Patches and fixes](https://github.com/arqante/BaseModEx/wiki/Patches)
+<h3>
+  <ul>
+    <li><a href="https://github.com/arqante/BaseModEx/wiki/Patches">Patches and fixes</li>
+  </ul>
+</h3>
