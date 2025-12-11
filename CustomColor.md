@@ -26,7 +26,8 @@ The first one allows you to copy all colors and paths that are associated with *
 ```java
 Builder copyFrom(AbstractCard.CardColor cardColor)
 ```
-`cardColor` - some registered custom `CardColor`
+- `cardColor` - some registered custom `CardColor`
+<br>
 
 Here's a little example to better explain the concept:
 ```java
@@ -40,10 +41,21 @@ CustomColor customColor = CustomColor.builder()
 
 BaseModEx.addColor(customColor);
 ```
+<br>
 
 ### `allColors`
 The second function sets all the `Color` properties of the current `Builder` object to a single shared `Color`:
 ```java
 Builder allColors(Color sharedColor)
 ```
-`sharedColor` - new shared color
+- `sharedColor` - new shared color
+<br>
+
+Of course, you can always overwrite the shared color like this:
+```java
+CustomColor customColor = CustomColor.builder().cardColor(YOUR_ENUM)
+                                     .allColors(Color.GREEN)
+                                     .frameColor(Color.BLUE)
+                                     //...
+```
+
